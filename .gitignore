@@ -1,0 +1,21 @@
+/node_modules
+/dist
+/build
+/coverage
+/logs
+/tmp
+/cache
+/temp
+/backup
+
+## IDE files
+.idea
+.vscode
+.DS_Store/*
+**/.DS_Store
+.cursorrules
+
+# env file
+.env
+.env-production
+.env-prod
